@@ -43,6 +43,12 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 
 </div>
 
+<div align="center">
+
+*(Note: Some features are tucked away behind long-press gestures—explore the header if you like hidden tools.)*
+
+</div>
+
 ---
 <div align="center">
   
