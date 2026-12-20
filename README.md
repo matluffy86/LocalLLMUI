@@ -72,7 +72,7 @@ I am a solo AI enthusiast who wanted a mobile chat client that balances clean de
 
 </div>
 
-1. Download the latest APK from the **[Releases](https://github.com)** page.
+1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v0.1.1)** page.
 2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/a6e748f9f315d8532dc1435d70c315e2994c855b2288da8684cb19665a36b714)** if desired.
 3. Open the `.apk` on your Android device and allow installation from unknown sources.
 4. Load a local `.gguf` model or configure your API URL inside **Settings**.
