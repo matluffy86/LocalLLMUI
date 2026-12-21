@@ -72,8 +72,7 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 </div>
 
 1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v0.1.2)** page.
-2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/8e9da1d2bdc83c14b722140ee3504c8bf2b15b368c3656ca2e0d8e1de64c1934
-)** if desired.
+2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/3d4d9f2c51d7f1bb7a2e1fcb0a09dcf559bb68d9c763e585dd36aa0f69b39376)** if desired.
 3. Open the `.apk` on your Android device and allow installation from unknown sources.
 4. Load a local `.gguf` model or configure your API URL inside **Settings**.
 
