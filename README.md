@@ -27,19 +27,16 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 ---
 <div align="center">
   
-***Interface Preview***
+***Interface Preview For v0.1.2***
 
 </div>
 
 <div align="center">
 
-| Chat Interface | Sampler Controls | Formatting & Templates |
+| Chat Interface | Engine | New Sidebar |
 | :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/28758bce-44cd-4b18-abf1-c2c134dfa52b" width="220" /> | <img src="https://github.com/user-attachments/assets/7913fbcc-eb7e-49d5-abfa-9915d7cc0113" width="220" /> | <img src="https://github.com/user-attachments/assets/ed86df4d-65a2-4f53-978f-13b7af7c4f83" width="220" /> |
+| <img src="https://github.com/user-attachments/assets/d6e88e8c-c29d-451e-9ffc-a12be1c00153" width="220" /> | <img src="https://github.com/user-attachments/assets/135bab7a-4374-406f-a530-afd68048ecea" width="220" /> | <img src="https://github.com/user-attachments/assets/aef207fe-5d10-46ea-998a-aa0966fd9359" width="220" /> |
 
-| In-App Logcat | Extra & Memory Monitor | Engine |
-| :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/004eedc5-d8a1-4503-8715-6eba737991c4" width="220" /> | <img src="https://github.com/user-attachments/assets/f2eb1fb7-f1a0-4688-9551-571387e3a822" width="220" /> | <img src="https://github.com/user-attachments/assets/71147852-6ac0-4ffb-b7ba-f6cdbe116940" width="220" /> |
 
 </div>
 
@@ -50,26 +47,22 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 </div>
 
 ---
-<div align="center">
-  
-***Why I Built This?***
 
-</div>
-
-<div align="center">
-
-I am a solo AI enthusiast who wanted a mobile chat client that balances clean design with granular control. Most mobile apps force a choice between a modern layout or advanced parameters. LocalLLMUI combines a distraction-free frosted glass UI with full sampler tuning, local inference, and custom endpoint support.
-
-</div>
-
----
-
-***Core Capabilities:***
+## ***Core Capabilities:***
 
 * **Dual Backends:** Run local `.gguf` files offline via `llama.cpp` (with persistent model staging and a one-tap **Load** button), or connect to OpenAI-compatible endpoints like Ollama, LM Studio, KoboldCpp, vLLM, and OpenRouter.
 * **Granular Sampling:** Stepped snap-tick sliders and manual inputs for Temperature, Min-P, Top-P, Top-K, DRY, XTC, Mirostat, and Repeat Penalty alongside built-in chat templates (ChatML, Llama 3, DeepSeek-R1, Gemma, Mistral, and more).
 * **Workflow Tools:** Resume cut-off replies seamlessly with the **Continue (`>>`)** button, expand long prompt fields into a fullscreen editor, use `/` slash commands, attach multiple files with token counts, and listen via offline Android TTS.
 * **Diagnostics & Local-First Privacy:** Built-in real-time **Logcat** viewer, live RAM/storage monitor with one-tap model unload, optional biometric lock, screen-capture shield, and full JSON backup/restore.
+
+## ***What's New in v0.1.2:***
+
+- **Local Vision Support (`mmproj.gguf`):** Load multimodal vision projectors directly alongside your local GGUF models.
+- **Project Notebooks:** Organize dedicated study or project spaces in the sidebar with custom instructions and persistent reference notes.
+- **Redesigned Workspace & Settings:** Cleaner Gemini-style sidebar with quick search toggle, session pinning, separated user/roleplay profiles, and a unified Settings hub.
+- **Upgraded Attachments & Inline Editing:** New format picker for `.txt`, `.md`, `.pdf`, `.json`, and images, plus inline AI response editing and quick copy buttons.
+- **Safer Storage & Context Engine:** Crash-safe atomic `.tmp` saves and automatic context-window budgeting to prevent KV-cache overflows on long chats.
+
 
 ---
 <div align="center">
@@ -78,23 +71,12 @@ I am a solo AI enthusiast who wanted a mobile chat client that balances clean de
 
 </div>
 
-1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v0.1.1)** page.
-2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/a6e748f9f315d8532dc1435d70c315e2994c855b2288da8684cb19665a36b714)** if desired.
+1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v0.1.2)** page.
+2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/8e9da1d2bdc83c14b722140ee3504c8bf2b15b368c3656ca2e0d8e1de64c1934
+)** if desired.
 3. Open the `.apk` on your Android device and allow installation from unknown sources.
 4. Load a local `.gguf` model or configure your API URL inside **Settings**.
 
----
-<div align="center">
-
-***Testing & Feedback***
-
-</div>
-
-<div align="center">
-
-This early release has primarily been tested on a **Samsung Galaxy S24 Ultra**. If you run into crashes, layout issues, or model-loading bugs on other devices, please open an **[Issue](https://github.com)** with your phone model and Android version.
-
-</div>
 
 ---
 <div align="center">
@@ -108,3 +90,9 @@ This early release has primarily been tested on a **Samsung Galaxy S24 Ultra**. 
 LocalLLMUI is completely free. If it improves your mobile AI workflow, feel free to support development on **[Buy Me a Coffee](https://buymeacoffee.com/matluffy86)**.
 
 </div>
+
+
+
+
+
+
