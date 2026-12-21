@@ -1,9 +1,9 @@
 ---
-Name: Bug Report
-About: Report a crash, UI glitch, or model-loading issue on your device
+Name: "Bug Report"
+About: "Report a crash, UI glitch, or model-loading issue on your device"
 Title: "[BUG] "
-Labels: bug
-Assignees: ''
+Labels: ["bug"]
+Assignees: []
 ---
 
 ### 📱 Device Information
