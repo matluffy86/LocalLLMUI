@@ -55,13 +55,22 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 * **Workflow Tools:** Resume cut-off replies seamlessly with the **Continue (`>>`)** button, expand long prompt fields into a fullscreen editor, use `/` slash commands, attach multiple files with token counts, and listen via offline Android TTS.
 * **Diagnostics & Local-First Privacy:** Built-in real-time **Logcat** viewer, live RAM/storage monitor with one-tap model unload, optional biometric lock, screen-capture shield, and full JSON backup/restore.
 
-## ***What's New in v0.1.2:***
+### 🚀 LocalLLMUI v1.0.3 — Navigation, Editor & Engine Improvements
 
-- **Local Vision Support (`mmproj.gguf`):** Load multimodal vision projectors directly alongside your local GGUF models.
-- **Project Notebooks:** Organize dedicated study or project spaces in the sidebar with custom instructions and persistent reference notes.
-- **Redesigned Workspace & Settings:** Cleaner Gemini-style sidebar with quick search toggle, session pinning, separated user/roleplay profiles, and a unified Settings hub.
-- **Upgraded Attachments & Inline Editing:** New format picker for `.txt`, `.md`, `.pdf`, `.json`, and images, plus inline AI response editing and quick copy buttons.
-- **Safer Storage & Context Engine:** Crash-safe atomic `.tmp` saves and automatic context-window budgeting to prevent KV-cache overflows on long chats.
+This release focuses on smoother character navigation, better fullscreen text editing above the keyboard, smarter GGUF model memory handling, and screen wake-lock support during generation.
+
+> **Developer Note on Vision (`mmproj`):** Vision Projector (`mmproj`) works! Still figuring out which GGUF vision models run flawlessly—when I tested sending the same image 5 times to a model to describe it, 2 out of 5 tries nailed the full picture, so feel free to experiment and see what works best on your device.
+
+#### ✨ New Features
+* **Stay Awake During Generation:** Added screen wake-lock while the AI is actively streaming a response so your display never dims or sleeps mid-generation.
+
+#### 🎨 UI & Navigation Improvements
+* **Character Navigation Flow Fix:** Fixed back navigation from Character chats so pressing the top back arrow or system back button returns directly to the Characters list and cleanly exits to the main chat screen without looping.
+* **Expandable Prompt Box Upgrade:** Added proper vertical scrolling and IME keyboard padding to all fullscreen expanded prompt editors so bottom lines remain visible and editable above the keyboard.
+
+#### ⚙️ Engine & Document Fixes
+* **Smart GGUF Auto-Load:** Local GGUF models now stay connected in memory while the app is backgrounded, automatically unload when cleared from recent tasks, and auto-reload on the next app launch.
+* **Document Reader Fix:** Fixed TXT, PDF, and JSON file attachments—the app can now properly read PDF and TXT files converted directly on Android.
 
 
 ---
@@ -71,8 +80,8 @@ LocalLLMUI is distributed as a free, closed-source APK while I continue refining
 
 </div>
 
-1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v0.1.2)** page.
-2. Verify the build on **[VirusTotal (0/66 Clean)](https://www.virustotal.com/gui/file/3d4d9f2c51d7f1bb7a2e1fcb0a09dcf559bb68d9c763e585dd36aa0f69b39376)** if desired.
+1. Download the latest APK from the **[Releases](https://github.com/matluffy86/LocalLLMUI/releases/tag/v1.0.3)** page.
+2. Verify the build on **[VirusTotal (0/65 Clean)](https://www.virustotal.com/gui/file/3c3497a1bff37a7ec92cfb0847516cd40e50bbe171ebc14e8f2bee47cc7e9cc0)** if desired.
 3. Open the `.apk` on your Android device and allow installation from unknown sources.
 4. Load a local `.gguf` model or configure your API URL inside **Settings**.
 
